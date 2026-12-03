@@ -1943,61 +1943,8 @@ line-height: 1;
     display: block;
 }
 
-@media (max-width: 991px) {
 
-    .hamburger {
-        display: flex;
-        margin-left: auto;
-        z-index: 1001;
-    }
-
-    .navbar {
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background: #FFFFFF;
-        display: none;
-        padding: 20px 5%;
-        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
-        z-index: 1000;
-    }
-
-    .navbar ul {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 20px;
-    }
-
-    #menu-toggle:checked ~ .navbar {
-        display: block;
-    }
-
-    /* Mobile Donate Button */
-
-    .mobile-donate {
-        display: list-item;
-    }
-
-    .mobile-donate a {
-        display: inline-block;
-        background: #286B55;
-        color: #FFFFFF !important;
-        padding: 12px 25px;
-        border-radius: 5px;
-        margin-top: 5px;
-    }
-
-    .donate-btn {
-        display: none;
-    }
-
-}
-
-#menu-toggle {
-    display: none;
-}
+/* Responsive*/
 
 @media (max-width: 991px) {
 
@@ -2030,7 +1977,7 @@ line-height: 1;
         display: block;
     }
 
-    /* Mobile Donate Button */
+/* Mobile Donate Button */
 
     .mobile-donate {
         display: list-item;
@@ -2056,6 +2003,7 @@ line-height: 1;
 }
 
 /* Tablet and Mobile Navbar */
+
 @media (max-width: 991px) {
 
     .top-header {
@@ -2574,6 +2522,7 @@ line-height: 1;
     }
 
 }
+
 
 /* Footer Responsive */
 
